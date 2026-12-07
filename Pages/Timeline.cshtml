@@ -1,0 +1,49 @@
+﻿@page
+@{
+    ViewData["Title"] = "Timeline — Outbreak Atlas";
+}
+
+<header class="page-heading">
+    <p class="eyebrow">A few moments in a long history</p>
+    <h1>Outbreaks<br /><span>through time.</span></h1>
+    <p>A short, selective timeline. Each event has its own context; dates and labels are an invitation to explore, not the whole story.</p>
+</header>
+
+<ol class="timeline-list">
+    <li class="timeline-item">
+        <span class="timeline-date">c. 541–549</span>
+        <h2>Plague of Justinian</h2>
+        <p>Plague reached parts of the Byzantine Empire and the Mediterranean world during the reign of Justinian I.</p>
+        <span class="timeline-type">Bacterial</span>
+    </li>
+    <li class="timeline-item">
+        <span class="timeline-date">1347–1351</span>
+        <h2>The Black Death</h2>
+        <p>A devastating wave of plague spread through connected regions across Europe, Asia, and North Africa.</p>
+        <a asp-page="/History/BlackDeath" aria-label="Read about the Black Death">↗</a>
+    </li>
+    <li class="timeline-item">
+        <span class="timeline-date">19th century</span>
+        <h2>Cholera pandemics</h2>
+        <p>Repeated cholera pandemics made water, sanitation, and the design of growing cities urgent public concerns.</p>
+        <a asp-page="/History/Cholera" aria-label="Read about cholera">↗</a>
+    </li>
+    <li class="timeline-item">
+        <span class="timeline-date">1918–1920</span>
+        <h2>Influenza pandemic</h2>
+        <p>An influenza A (H1N1) pandemic spread around the world amid the upheaval of the First World War and its aftermath.</p>
+        <a asp-page="/History/1918Influenza" aria-label="Read about the 1918 influenza pandemic">↗</a>
+    </li>
+    <li class="timeline-item">
+        <span class="timeline-date">1981–present</span>
+        <h2>HIV/AIDS pandemic</h2>
+        <p>A global epidemic transformed communities and helped shape decades of activism, research, prevention, and care.</p>
+        <span class="timeline-type">Viral</span>
+    </li>
+    <li class="timeline-item">
+        <span class="timeline-date">2019–present</span>
+        <h2>COVID-19 pandemic</h2>
+        <p>The disease caused by SARS-CoV-2 altered daily life around the world and continues to shape public-health research.</p>
+        <span class="timeline-type">Viral</span>
+    </li>
+</ol>

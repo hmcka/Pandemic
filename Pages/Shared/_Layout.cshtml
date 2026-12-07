@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f2eb" />
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <a class="brand" asp-page="/Index" aria-label="Outbreak Atlas home">
+            <span class="brand-mark" aria-hidden="true">OUTBREAK</span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a asp-page="/About">About</a>
+            <a asp-page="/Timeline">Timeline</a>
+            <a asp-page="/Symptomology">Symptomology</a>
+        </nav>
+    </header>
+
+    <main id="main-content" class="page-shell" role="main">
+        @RenderBody()
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" asp-page="/Index">
+            <span class="brand-mark" aria-hidden="true">O</span>
+            <span>OUTBREAK<br />ATLAS</span>
+        </a>
+        <p>A learning project about disease, history, and the worlds in between.</p>
+        <a class="text-link" asp-page="/About">About this project <span aria-hidden="true">→</span></a>
+        <span class="footer-end">MADE FOR THE CURIOUS · 2026</span>
+    </footer>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

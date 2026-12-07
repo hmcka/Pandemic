@@ -1,0 +1,78 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Outbreak Atlas — A history of pandemics";
+}
+
+<section class="hero">
+    <div class="hero-copy">
+        <p class="eyebrow">A living history · Issue 01</p>
+        <h1>When the world<br />changes <span>course.</span></h1>
+        <p class="hero-intro">A field guide to the outbreaks that moved through human history—and the people, places, and ideas they left behind.</p>
+        <a class="button button-dark" asp-page="/Timeline">Explore the timeline <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="hero-art" role="img" aria-label="Abstract illustrated map with a coral-colored outbreak marker">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="art-map">
+            <span class="map-label label-north">NORTH<br />ATLANTIC</span>
+            <span class="map-label label-south">INDIAN<br />OCEAN</span>
+            <span class="map-dot"></span>
+            <span class="map-caption">One world.<br />Many turning points.</span>
+        </div>
+        <span class="art-index">FIG. 01 — CONNECTIONS</span>
+    </div>
+</section>
+
+<section class="intro-strip">
+    <p class="eyebrow">The big picture</p>
+    <p>Outbreaks are more than dates and disease names. They are stories of <em>connection</em>—between people, microbes, medicine, and the worlds we build.</p>
+</section>
+
+<section class="section-block">
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">Start exploring</p>
+            <h2>History, in chapters.</h2>
+        </div>
+        <a class="text-link" asp-page="/Timeline">View the full timeline <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="story-grid">
+        <a class="story-card card-umber" asp-page="/History/BlackDeath">
+            <span class="card-number">01 / 14TH CENTURY</span>
+            <span class="card-symbol" aria-hidden="true">✳</span>
+            <span class="card-content">
+                <span class="card-kicker">Bacterial · Yersinia pestis</span>
+                <span class="card-title">The Black Death</span>
+                <span class="card-summary">A pandemic that reshaped communities across Europe, Asia, and North Africa.</span>
+                <span class="card-arrow" aria-hidden="true">↗</span>
+            </span>
+        </a>
+        <a class="story-card card-blue" asp-page="/History/1918Influenza">
+            <span class="card-number">02 / 1918–1920</span>
+            <span class="card-symbol" aria-hidden="true">◌</span>
+            <span class="card-content">
+                <span class="card-kicker">Viral · Influenza A (H1N1)</span>
+                <span class="card-title">The 1918 flu</span>
+                <span class="card-summary">A fast-moving influenza pandemic in a world nearing the end of war.</span>
+                <span class="card-arrow" aria-hidden="true">↗</span>
+            </span>
+        </a>
+        <a class="story-card card-green" asp-page="/History/Cholera">
+            <span class="card-number">03 / 19TH CENTURY</span>
+            <span class="card-symbol" aria-hidden="true">≈</span>
+            <span class="card-content">
+                <span class="card-kicker">Bacterial · Vibrio cholerae</span>
+                <span class="card-title">Cholera’s journeys</span>
+                <span class="card-summary">How trade, cities, and clean-water infrastructure became part of the story.</span>
+                <span class="card-arrow" aria-hidden="true">↗</span>
+            </span>
+        </a>
+    </div>
+</section>
+
+<section class="quote-band">
+    <p class="eyebrow">A note on perspective</p>
+    <p>“To understand an outbreak, look beyond the pathogen.”</p>
+    <span>PEOPLE · PLACE · PREVENTION</span>
+</section>
