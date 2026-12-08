@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f5f2eb" />
     <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/reset.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
 </head>
 <body>
@@ -25,13 +26,7 @@
     </main>
 
     <footer class="site-footer">
-        <a class="brand footer-brand" asp-page="/Index">
-            <span class="brand-mark" aria-hidden="true">O</span>
-            <span>OUTBREAK<br />ATLAS</span>
-        </a>
-        <p>A learning project about disease, history, and the worlds in between.</p>
-        <a class="text-link" asp-page="/About">About this project <span aria-hidden="true">→</span></a>
-        <span class="footer-end">MADE FOR THE CURIOUS · 2026</span>
+        <p>Kick that football out of town.</p>
     </footer>
 
     @await RenderSectionAsync("Scripts", required: false)

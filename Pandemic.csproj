@@ -5,6 +5,8 @@
     <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Smart App Control blocks the unsigned Pandemic.exe; run via dotnet.exe instead -->
+    <UseAppHost>false</UseAppHost>
   </PropertyGroup>
 
   </Project>  
