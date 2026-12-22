@@ -10,6 +10,7 @@
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
+    <!-- Default Claude header -->
     <header class="site-header">
         <a class="brand" asp-page="/Index" aria-label="Outbreak Atlas home">
             <span class="brand-mark" aria-hidden="true">OUTBREAK</span>
@@ -20,6 +21,20 @@
             <a asp-page="/Symptomology">Symptomology</a>
         </nav>
     </header>
+
+    <!-- New header -->
+    <header class="main-header">
+         <a class="brand" asp-page="/Index" aria-label="Outbreak Atlas home">
+            <span class="brand-mark" aria-hidden="true">OUTBREAK</span>
+        </a>
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a asp-page="/About">About</a></li>
+      <li><a asp-page="/Timeline">Timeline</a></li>
+      <li><a asp-page="/Symptomology">Symptomology</a></li>
+    </ul>
+  </nav>
+</header>
 
     <main id="main-content" class="page-shell" role="main">
         @RenderBody()
