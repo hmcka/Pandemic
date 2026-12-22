@@ -165,3 +165,38 @@ h1 {
     scroll-behavior: auto;
   }
 }
+
+/*The new CSS is below*/
+/*2 out of 3 of nav reset is in the reset.css file. may want to add last item later.*/
+nav {
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+}
+
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-block: 0.5rem;
+
+  background: var(--muted);
+  /* Adding a border provides a visual separator in forced-colors mode */
+  border-block-end: 1px solid var(--muted); /* --color-bg-subtle in original*/
+  box-shadow: 0 0 4px 2px oklch(from currentcolor l c h / 0.25);
+}
+
+.main-header nav {
+  ul {
+    display: flex;
+    flex-wrap: wrap; /* The ultimate fallback */
+  }
+}
+
+a {
+  display: block;
+  padding-block: 0.5em;
+  padding-inline: 1.5em;
+}
